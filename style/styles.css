@@ -1,0 +1,24 @@
+/* Estilos básicos - Go Live Server */
+body {
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #cf3d3d;
+    background-image: url("/images/img.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh
+    img src="img1.jpeg;;"
+}
+
+h1 {
+    color: #d90f0f;
+    border-bottom: 2px solid #17b9e6;
+    padding-bottom: 10px;
+}
