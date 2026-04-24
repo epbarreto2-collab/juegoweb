@@ -1,0 +1,40 @@
+.body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+
+    background-image: url(/images/img.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    font-family: sans-serif;
+    font-size: 3.5rem;
+
+}
+
+p{
+    color: #41433d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    font-size: 3.1rem;
+
+}
+ol{display: ;
+
+}
+
+.boton{
+    background-color: #bbdcbb;
+    border: 2px solid #0d0d0c;
+    color: #41433d;
+    padding: 16px 32px;
+    ;
+}
